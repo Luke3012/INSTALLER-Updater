@@ -32,7 +32,7 @@ Namespace My
         
         <Global.System.Diagnostics.DebuggerStepThroughAttribute()>  _
         Protected Overrides Sub OnCreateMainForm()
-            Me.MainForm = Global.updater.download
+            Me.MainForm = Global.updater.init
         End Sub
     End Class
 End Namespace
